@@ -1,0 +1,13 @@
+{
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": ".*[\\\\/]lib[\\\\/].*\\.dart$",
+        "cmd": "flutter run",
+        "isAsync": true,
+        "message": "저장됨 → flutter run",
+        "messageFinished": "flutter run 종료"
+      }
+    ]
+  }
+}
